@@ -1,0 +1,33 @@
+# <Transmitter Set: Tx: 46 LEO_Satellite_6 - Point 1> 
+# <Receiver Set: Rx: 13 User_vehicle > 
+# <number of receiver points>
+# <receiver point number> <number of paths for this point>
+#	rx pt summary:
+#	<received power (dBm)>
+#	<mean time of arrival (sec)>
+#	<delay spread (sec)>
+#		path summary:
+#		<path number>
+#		<total interactions for path> (not including Tx and Rx)
+#		<received power(dBm)>
+#		<phase(deg)>
+#		<time of arrival(sec)>
+#		<arrival theta(deg)>
+#		<arrival phi(deg)>
+#		<departure theta(deg)>
+#		<departure phi(deg)>
+#			interactions summary:
+#			<interaction description> (Tx:transmitter, Rx:receiver, T:transmission, R:reflection, D:diffraction)
+#			<cartesian locations of interactions> (including Tx and Rx)
+1
+1 2
+-142.647 0.000333893 6.14855e-09
+1 0 -145.651 30.8674 0.000333889 0.130977 100.587 179.869 -79.4134
+Tx-Rx 
+0 0 100099
+42.0394 -224.926 2
+2 1 -149.207 96.1184 0.000333902 179.869 100.587 179.869 -79.4134
+Tx-R-Rx 
+0 0 100099
+42.0386 -224.922 0
+42.0394 -224.926 2

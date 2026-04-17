@@ -1,0 +1,62 @@
+clear;
+close all;
+clc
+
+%%
+R_e = 6378000;
+R_sat = 7128000;
+M_e = 5.9722e24;
+G = 6.6743e-11;
+
+% LEO Satellite 1
+% r_u = [-45.654510; -141.086644; 2];
+% r_sat = [0.325606262334647; -0.311730646363995; 0.892639101790834]*8.292123531063376e+05 + r_u + [0; 0; R_e];
+% r_sat_1 = r_sat/norm(r_sat);
+% r_sat_2 = r_u + [0; 0; R_e];
+% r_sat_2 = r_sat_2/norm(r_sat_2);
+
+% LEO Satellite 2
+r_u = [-100; -90; 2];
+r_sat = [0.280923899113353; 0.326234205421959; 0.902581301667420]*8.212343749818439e+05 + r_u + [0; 0; R_e];
+r_sat_1 = r_sat/norm(r_sat);
+r_sat_2 = r_u + [0; 0; R_e];
+r_sat_2 = r_sat_2/norm(r_sat_2);
+
+w_sat = sqrt(G*M_e/R_sat^3);
+w_sat = w_sat*cross(r_sat_1, r_sat_2)/norm(cross(r_sat_1, r_sat_2));
+
+t = [1/125:1/125:60];
+r_sat = zeros(3, length(t)+1);
+v_sat = zeros(3, length(t)+1);
+
+r_sat(:, 1) = R_sat*r_sat_1 - [0; 0; R_e];
+v_sat(:, 1) = cross(w_sat, R_sat*r_sat_1);
+
+for idx0 = 1:length(t)
+    Theta = w_sat*t(idx0);
+    
+    rot_angle = norm(Theta);
+    axis = Theta/norm(Theta);
+    
+    azi = angle(axis(1) + 1i*axis(2));
+    ele = acos(axis(3));
+    
+    % Any vector 
+    Rot = Rot_z(azi)*Rot_y(ele - pi/2)*Rot_x(rot_angle)*Rot_y(pi/2 - ele)*Rot_z(-azi);
+    r_sat(:, idx0+1) = Rot*r_sat_1;
+    v_sat(:, idx0+1) = cross(w_sat, R_sat*r_sat(:, idx0+1));
+    r_sat(:, idx0+1) = R_sat*r_sat(:, idx0+1) - [0; 0; R_e];
+end
+
+
+function R_x = Rot_x(angle)
+    R_x = [1 0 0; 0 cos(angle) -sin(angle); 0 sin(angle) cos(angle)];
+end
+
+function R_y = Rot_y(angle)
+    R_y = [cos(angle) 0 sin(angle); 0 1 0; -sin(angle) 0 cos(angle)];
+end
+
+function R_z = Rot_z(angle)
+    R_z = [cos(angle) -sin(angle) 0; sin(angle) cos(angle) 0; 0 0 1];
+end

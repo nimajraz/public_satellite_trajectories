@@ -1,0 +1,92 @@
+<!DOCTYPE InSite>
+<InSite version="3.4.4.11" revision="77081" shared="false" location="trunk" host="JW7-57" date="Tue Dec 13 2022">
+  <remcom::rxapi::CreateX3DGeometryCache>
+    <CPUThreads>
+      <remcom::rxapi::Integer Value="16"/>
+    </CPUThreads>
+    <CacheFilename>
+      <remcom::rxapi::FileDescription>
+        <Filename>
+          <remcom::rxapi::String Value="./Boston.X3DGeometry.cache"/>
+        </Filename>
+        <FilenameChecksum>
+          <remcom::rxapi::String/>
+        </FilenameChecksum>
+      </remcom::rxapi::FileDescription>
+    </CacheFilename>
+    <GeometryList>
+      <remcom::rxapi::GeometryList>
+        <Geometry>
+          <remcom::rxapi::Foliage>
+            <GeometrySource>
+              <remcom::rxapi::WirelessInSiteGeometry>
+                <Filename>
+                  <remcom::rxapi::FileDescription>
+                    <Filename>
+                      <remcom::rxapi::String Value="./Trees height and Width sample.veg"/>
+                    </Filename>
+                    <FilenameChecksum>
+                      <remcom::rxapi::String/>
+                    </FilenameChecksum>
+                  </remcom::rxapi::FileDescription>
+                </Filename>
+              </remcom::rxapi::WirelessInSiteGeometry>
+            </GeometrySource>
+          </remcom::rxapi::Foliage>
+        </Geometry>
+        <Geometry>
+          <remcom::rxapi::Terrain>
+            <GeometrySource>
+              <remcom::rxapi::WirelessInSiteGeometry>
+                <Filename>
+                  <remcom::rxapi::FileDescription>
+                    <Filename>
+                      <remcom::rxapi::String Value="./Boston terrain.ter"/>
+                    </Filename>
+                    <FilenameChecksum>
+                      <remcom::rxapi::String/>
+                    </FilenameChecksum>
+                  </remcom::rxapi::FileDescription>
+                </Filename>
+              </remcom::rxapi::WirelessInSiteGeometry>
+            </GeometrySource>
+          </remcom::rxapi::Terrain>
+        </Geometry>
+        <Geometry>
+          <remcom::rxapi::City>
+            <GeometrySource>
+              <remcom::rxapi::WirelessInSiteGeometry>
+                <Filename>
+                  <remcom::rxapi::FileDescription>
+                    <Filename>
+                      <remcom::rxapi::String Value="./Boston Remcom Sample_002_Geographic.city"/>
+                    </Filename>
+                    <FilenameChecksum>
+                      <remcom::rxapi::String/>
+                    </FilenameChecksum>
+                  </remcom::rxapi::FileDescription>
+                </Filename>
+              </remcom::rxapi::WirelessInSiteGeometry>
+            </GeometrySource>
+          </remcom::rxapi::City>
+        </Geometry>
+      </remcom::rxapi::GeometryList>
+    </GeometryList>
+    <IncludeTerrainEdges>
+      <remcom::rxapi::Boolean Value="false"/>
+    </IncludeTerrainEdges>
+    <Origin>
+      <remcom::rxapi::GeographicPoint>
+        <Altitude>
+          <remcom::rxapi::Double Value="0"/>
+        </Altitude>
+        <Latitude>
+          <remcom::rxapi::Double Value="42.356283772107801"/>
+        </Latitude>
+        <Longitude>
+          <remcom::rxapi::Double Value="-71.059295305889194"/>
+        </Longitude>
+      </remcom::rxapi::GeographicPoint>
+    </Origin>
+  </remcom::rxapi::CreateX3DGeometryCache>
+</InSite>

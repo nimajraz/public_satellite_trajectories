@@ -1,0 +1,7 @@
+GOTO commented 
+ECHO %PATH%|find /i "C:\ProgramData\Microsoft\Windows\Start Menu\Programs\Remcom\Wireless InSite 3.3.1\bin\calc\">nul  || PATH C:\ProgramData\Microsoft\Windows\Start Menu\Programs\Remcom\Wireless InSite 3.3.1\bin\calc\; %PATH%
+:: Adds the path of calcprop if it doesn't exist 
+wibatch -file "Boston.Channel generation LEO SatCom.xml" -outdir "x3d/"
+:commented
+"C:\Program Files\Remcom\Wireless InSite 3.4.4\bin\\calc\wibatch.exe" -file "Boston.Channel generation LEO SatCom.xml" -outdir "x3d/"
+

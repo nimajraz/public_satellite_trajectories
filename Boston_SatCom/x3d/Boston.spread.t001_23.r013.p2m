@@ -1,0 +1,4 @@
+# <Transmitter Set: Tx: 23 LEO_Satellite_1 - Point 1> 
+# <Receiver Set: Rx: 13 User_vehicle> 
+# <X(m)> <Y(m)> <Z(m)> <Distance(m)> <DelaySpread(sec)>
+1 -15 -14 2 100090 5.87366e-09

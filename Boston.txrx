@@ -1,0 +1,531 @@
+begin_<points> User_vehicle
+project_id 13
+active
+vertical_line no
+pattern_shown yes
+cube_size 0.00000
+CVxLength 10.00000
+CVyLength 10.00000
+CVzLength 10.00000
+AutoPatternScale
+ShowDescription yes
+CVsVisible no
+CVsLocation -1
+PatternOption ReceiverAntennaOption
+CVsThickness 3
+begin_<location> 
+begin_<reference> 
+cartesian
+longitude -71.059295305889194
+latitude 42.356283772107801
+visible yes
+terrain
+end_<reference>
+nVertices 1
+42.039405068096798 -224.926035751384006 2.000000000000000
+end_<location>
+pattern_show_arrow no
+pattern_show_as_sphere no
+generate_p2p no
+use_apg_acceleration no
+is_transmitter no
+is_receiver yes
+begin_<transmitter> 
+begin_<pattern> 
+antenna 0
+waveform -1
+alignmentMode spherical 0.00000 90.00000 0.00000
+rotation_x_calc 0.00000
+rotation_y_calc -0.00000
+rotation_z_calc -0.00000
+end_<pattern>
+power 0.00000
+totalArrayPower true
+end_<transmitter>
+begin_<receiver> 
+begin_<pattern> 
+antenna 8
+waveform 2
+alignmentMode spherical 0.00000 90.00000 0.00000
+rotation_x_calc 0.00000
+rotation_y_calc -0.00000
+rotation_z_calc -0.00000
+end_<pattern>
+NoiseFigure 3.00000
+end_<receiver>
+powerDistribution Uniform 10.00000 10.00000 inactive nosampling 10
+end_<points>
+begin_<PlaneWave> LEO_Satellite_1
+TxSet 23
+active
+begin_<location> 
+begin_<reference> 
+cartesian
+longitude -71.059295305889194
+latitude 42.356283772107801
+visible no
+sealevel
+end_<reference>
+theta 23.02230
+phi 316.22699
+generate_p2p yes
+begin_<PlaneWaveBoundary> 
+nVertices 4
+178.26458 -1375.44728 2755.90471
+1441.43592 -1270.57034 2399.14502
+1441.43592 -176.32570 2720.82103
+178.26458 -281.20264 3077.58072
+end_<PlaneWaveBoundary>
+end_<location>
+begin_<antenna> 
+polarization RHCP
+waveform 2
+power 0.000000000000069143268984282717
+preferredUnit powerDensity
+end_<antenna>
+end_<PlaneWave>
+begin_<PlaneWave> GPS_Satellite_1
+TxSet 26
+inactive
+invisible
+begin_<location> 
+begin_<reference> 
+cartesian
+longitude -71.059295305889194
+latitude 42.356283772107801
+visible no
+sealevel
+end_<reference>
+theta 73.74320
+phi 160.94299
+generate_p2p yes
+begin_<PlaneWaveBoundary> 
+nVertices 4
+-3020.45978 168.48905 853.39587
+-2432.59921 1115.17180 1698.87008
+-2432.59921 1715.22064 1026.99165
+-3020.45978 768.53789 181.51744
+end_<PlaneWaveBoundary>
+end_<location>
+begin_<antenna> 
+polarization RHCP
+waveform 3
+power 0.000000000000004343702846392111
+preferredUnit powerDensity
+end_<antenna>
+end_<PlaneWave>
+begin_<PlaneWave> GPS_Satellite_2
+TxSet 28
+inactive
+invisible
+begin_<location> 
+begin_<reference> 
+cartesian
+longitude -71.059295305889194
+latitude 42.356283772107801
+visible no
+sealevel
+end_<reference>
+theta 62.04410
+phi 314.70700
+generate_p2p yes
+begin_<PlaneWaveBoundary> 
+nVertices 4
+1294.95514 -2586.21409 1509.11579
+2544.35121 -1792.26246 916.23556
+2544.35121 -1292.56135 1585.40699
+1294.95514 -2086.51298 2178.28722
+end_<PlaneWaveBoundary>
+end_<location>
+begin_<antenna> 
+polarization RHCP
+waveform 3
+power 0.000000000000004770564737663216
+preferredUnit powerDensity
+end_<antenna>
+end_<PlaneWave>
+begin_<PlaneWave> GPS_Satellite_3
+TxSet 29
+inactive
+invisible
+begin_<location> 
+begin_<reference> 
+cartesian
+longitude -71.059295305889194
+latitude 42.356283772107801
+visible no
+sealevel
+end_<reference>
+theta 25.77440
+phi 336.75101
+generate_p2p yes
+begin_<PlaneWaveBoundary> 
+nVertices 4
+553.47772 -1102.17276 2816.77552
+1729.91077 -1006.17882 2313.13812
+1729.91077 121.19919 2528.01783
+553.47772 25.20525 3031.65523
+end_<PlaneWaveBoundary>
+end_<location>
+begin_<antenna> 
+polarization RHCP
+waveform 3
+power 0.000000000000005889115186012272
+preferredUnit powerDensity
+end_<antenna>
+end_<PlaneWave>
+begin_<PlaneWave> GPS_Satellite_4
+TxSet 30
+inactive
+invisible
+begin_<location> 
+begin_<reference> 
+cartesian
+longitude -71.059295305889194
+latitude 42.356283772107801
+visible no
+sealevel
+end_<reference>
+theta 65.48520
+phi 49.33810
+generate_p2p yes
+begin_<PlaneWaveBoundary> 
+nVertices 4
+1127.21820 2289.22110 1914.14794
+2431.58633 1466.23898 1419.38486
+2431.58633 1853.84042 774.65394
+1127.21820 2676.82254 1269.41702
+end_<PlaneWaveBoundary>
+end_<location>
+begin_<antenna> 
+polarization RHCP
+waveform 3
+power 0.000000000000004645583309248710
+preferredUnit powerDensity
+end_<antenna>
+end_<PlaneWave>
+begin_<PlaneWave> GPS_Satellite_5
+TxSet 31
+inactive
+invisible
+begin_<location> 
+begin_<reference> 
+cartesian
+longitude -71.059295305889194
+latitude 42.356283772107801
+visible no
+sealevel
+end_<reference>
+theta 64.81380
+phi 80.57150
+generate_p2p yes
+begin_<PlaneWaveBoundary> 
+nVertices 4
+-301.15346 2224.31425 1527.89610
+1056.91804 2040.55322 1440.29535
+1056.91804 2326.84021 839.74808
+-301.15346 2510.60123 927.34883
+end_<PlaneWaveBoundary>
+end_<location>
+begin_<antenna> 
+polarization RHCP
+waveform 3
+power 0.000000000000004670032637897127
+preferredUnit powerDensity
+end_<antenna>
+end_<PlaneWave>
+begin_<PlaneWave> GPS_Satellite_6
+TxSet 32
+inactive
+invisible
+begin_<location> 
+begin_<reference> 
+cartesian
+longitude -71.059295305889194
+latitude 42.356283772107801
+visible no
+sealevel
+end_<reference>
+theta 50.03690
+phi 110.03600
+generate_p2p yes
+begin_<PlaneWaveBoundary> 
+nVertices 4
+-1455.80817 1651.74163 2175.62992
+-70.11363 1933.16611 2426.65721
+-70.11363 2532.51136 1754.73652
+-1455.80817 2251.08688 1503.70924
+end_<PlaneWaveBoundary>
+end_<location>
+begin_<antenna> 
+polarization RHCP
+waveform 3
+power 0.000000000000005194458892349963
+preferredUnit powerDensity
+end_<antenna>
+end_<PlaneWave>
+begin_<PlaneWave> GPS_Satellite_7
+TxSet 33
+inactive
+invisible
+begin_<location> 
+begin_<reference> 
+cartesian
+longitude -71.059295305889194
+latitude 42.356283772107801
+visible no
+sealevel
+end_<reference>
+theta 49.31870
+phi 247.64000
+generate_p2p yes
+begin_<PlaneWaveBoundary> 
+nVertices 4
+-1541.62167 -2220.04509 1538.01356
+-154.56848 -2526.16423 1822.53655
+-154.56848 -1903.38897 2492.58233
+-1541.62167 -1597.26983 2208.05934
+end_<PlaneWaveBoundary>
+end_<location>
+begin_<antenna> 
+polarization RHCP
+waveform 3
+power 0.000000000000005218788932038286
+preferredUnit powerDensity
+end_<antenna>
+end_<PlaneWave>
+begin_<PlaneWave> GPS_Satellite_8
+TxSet 34
+inactive
+invisible
+begin_<location> 
+begin_<reference> 
+cartesian
+longitude -71.059295305889194
+latitude 42.356283772107801
+visible no
+sealevel
+end_<reference>
+theta 16.86030
+phi 288.63501
+generate_p2p yes
+begin_<PlaneWaveBoundary> 
+nVertices 4
+-378.26791 -1309.22426 2590.49502
+880.42463 -1276.88611 2477.88827
+880.42463 -179.89369 2792.92010
+-378.26791 -212.23185 2905.52685
+end_<PlaneWaveBoundary>
+end_<location>
+begin_<antenna> 
+polarization RHCP
+waveform 3
+power 0.000000000000006051877187842106
+preferredUnit powerDensity
+end_<antenna>
+end_<PlaneWave>
+begin_<PlaneWave> LEO_Satellite_2
+TxSet 35
+active
+begin_<location> 
+begin_<reference> 
+cartesian
+longitude -71.059295305889194
+latitude 42.356283772107801
+visible no
+sealevel
+end_<reference>
+theta 73.85230
+phi 61.27230
+generate_p2p yes
+begin_<PlaneWaveBoundary> 
+nVertices 4
+511.96769 2503.70342 1211.37566
+1939.24789 1798.29494 978.46567
+1939.24789 1968.39943 463.27457
+511.96769 2673.80791 696.18456
+end_<PlaneWaveBoundary>
+end_<location>
+begin_<antenna> 
+polarization RHCP
+waveform 2
+power 0.000000000000051064603558539790
+preferredUnit powerDensity
+end_<antenna>
+end_<PlaneWave>
+begin_<PlaneWave> LEO_Satellite_3
+TxSet 41
+active
+begin_<location> 
+begin_<reference> 
+cartesian
+longitude -71.059295305889194
+latitude 42.356283772107801
+visible no
+sealevel
+end_<reference>
+theta 61.38280
+phi 68.44160
+generate_p2p yes
+begin_<PlaneWaveBoundary> 
+nVertices 4
+197.81670 2324.05048 1893.08634
+1621.75411 1905.51145 1647.55170
+1621.75411 2281.42678 1006.76540
+197.81670 2699.96580 1252.30004
+end_<PlaneWaveBoundary>
+end_<location>
+begin_<antenna> 
+polarization RHCP
+waveform 2
+power 0.000000000000100000000000000003
+preferredUnit powerDensity
+end_<antenna>
+end_<PlaneWave>
+begin_<PlaneWave> LEO_Satellite_4
+TxSet 44
+active
+begin_<location> 
+begin_<reference> 
+cartesian
+longitude -71.059295305889194
+latitude 42.356283772107801
+visible no
+sealevel
+end_<reference>
+theta 68.38540
+phi 359.60300
+generate_p2p yes
+begin_<PlaneWaveBoundary> 
+nVertices 4
+2045.33184 -587.16318 1250.69135
+2285.90621 -576.54880 643.72222
+2285.90621 557.15150 663.54784
+2045.33184 546.53711 1270.51696
+end_<PlaneWaveBoundary>
+end_<location>
+begin_<antenna> 
+polarization RHCP
+waveform 2
+power 0.000000000000100000000000000003
+preferredUnit powerDensity
+end_<antenna>
+end_<PlaneWave>
+begin_<PlaneWave> LEO_Satellite_5
+TxSet 45
+active
+begin_<location> 
+begin_<reference> 
+cartesian
+longitude -71.059295305889194
+latitude 42.356283772107801
+visible no
+sealevel
+end_<reference>
+theta 74.58650
+phi 299.46701
+generate_p2p yes
+begin_<PlaneWaveBoundary> 
+nVertices 4
+541.48403 -2662.77856 664.19693
+1964.28170 -1932.14428 432.83193
+1964.28170 -1772.10342 938.22964
+541.48403 -2502.73770 1169.59464
+end_<PlaneWaveBoundary>
+end_<location>
+begin_<antenna> 
+polarization RHCP
+waveform 2
+power 0.000000000000100000000000000003
+preferredUnit powerDensity
+end_<antenna>
+end_<PlaneWave>
+begin_<PlaneWave> LEO_Satellite_6
+TxSet 46
+active
+begin_<location> 
+begin_<reference> 
+cartesian
+longitude -71.059295305889194
+latitude 42.356283772107801
+visible no
+sealevel
+end_<reference>
+theta 0.00000
+phi 0.00000
+generate_p2p yes
+begin_<PlaneWaveBoundary> 
+nVertices 4
+-611.41571 -565.29169 2549.66881
+611.41571 -565.29169 2549.66881
+611.41571 565.29169 2549.66881
+-611.41571 565.29169 2549.66881
+end_<PlaneWaveBoundary>
+end_<location>
+begin_<antenna> 
+polarization RHCP
+waveform 2
+power 0.000000000000100000000000000003
+preferredUnit powerDensity
+end_<antenna>
+end_<PlaneWave>
+begin_<PlaneWave> LEO_Satellite_7
+TxSet 47
+inactive
+invisible
+begin_<location> 
+begin_<reference> 
+cartesian
+longitude -71.059295305889194
+latitude 42.356283772107801
+visible no
+sealevel
+end_<reference>
+theta 0.00000
+phi 0.00000
+generate_p2p yes
+begin_<PlaneWaveBoundary> 
+nVertices 4
+-611.41571 -565.29169 2549.66881
+611.41571 -565.29169 2549.66881
+611.41571 565.29169 2549.66881
+-611.41571 565.29169 2549.66881
+end_<PlaneWaveBoundary>
+end_<location>
+begin_<antenna> 
+polarization RHCP
+waveform 2
+power 0.000000000000100000000000000003
+preferredUnit powerDensity
+end_<antenna>
+end_<PlaneWave>
+begin_<PlaneWave> LEO_Satellite_8
+TxSet 48
+inactive
+invisible
+begin_<location> 
+begin_<reference> 
+cartesian
+longitude -71.059295305889194
+latitude 42.356283772107801
+visible no
+sealevel
+end_<reference>
+theta 0.00000
+phi 0.00000
+generate_p2p yes
+begin_<PlaneWaveBoundary> 
+nVertices 4
+-611.41571 -565.29169 2549.66881
+611.41571 -565.29169 2549.66881
+611.41571 565.29169 2549.66881
+-611.41571 565.29169 2549.66881
+end_<PlaneWaveBoundary>
+end_<location>
+begin_<antenna> 
+polarization RHCP
+waveform 2
+power 0.000000000000100000000000000003
+preferredUnit powerDensity
+end_<antenna>
+end_<PlaneWave>

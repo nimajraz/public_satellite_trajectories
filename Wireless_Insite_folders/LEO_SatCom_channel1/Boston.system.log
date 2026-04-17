@@ -1,0 +1,14 @@
+cd  
+C:\Users\bkumar2\OneDrive - North Carolina State University\Documents\Research\Toyota LEO SatCom Project II\Codes\Ray_Tracing_Boston
+dir /AD  
+ Volume in drive C is OS
+ Volume Serial Number is F086-2AFA
+
+ Directory of C:\Users\bkumar2\OneDrive - North Carolina State University\Documents\Research\Toyota LEO SatCom Project II\Codes\Ray_Tracing_Boston
+
+01/26/2024  11:23 PM    <DIR>          .
+01/26/2024  11:23 PM    <DIR>          ..
+01/26/2024  06:16 PM    <DIR>          status
+               0 File(s)              0 bytes
+               3 Dir(s)  1,735,572,221,952 bytes free
+del "C:\Users\bkumar2\OneDrive - North Carolina State University\Documents\Research\Toyota LEO SatCom Project II\Codes\Ray_Tracing_Boston\Boston.diag"  

@@ -1,0 +1,36 @@
+
+
+wibatch version 3.4.4.11 - r77081
+  Built with Microsoft Visual Studio 1900
+  Built with Qt 4.8.7
+  Using Qt 4.8.7
+
+2024.09.23 20:32:00.013 Hostname: barra (pid: 14632)
+2024.09.23 20:32:00.013 Set working directory: C:/Users/bkumar2/OneDrive - North Carolina State University/Documents/Research/Toyota LEO SatCom Project II/Codes/Ray_Tracing_Boston/Boston_SatCom
+2024.09.23 20:32:00.013 Mon Sep 23 20:32:00 2024
+
+2024.09.23 20:32:00.013 Creating geolocated X3D geometry cache (16 threads): ./Boston.X3DGeometry.cache
+2024.09.23 20:32:00.045 Loaded geometry: ./Trees height and Width sample.veg
+2024.09.23 20:32:00.313 Loaded geometry: ./Boston terrain.ter
+2024.09.23 20:32:00.761 Loaded geometry: ./Boston Remcom Sample_002_Geographic.city
+2024.09.23 20:32:00.771 Checking for duplicate facets
+2024.09.23 20:32:01.283 Scene: read 78252 facets.
+2024.09.23 20:32:01.355   Lowering structures to terrain
+2024.09.23 20:32:01.406     Done lowering structures to terrain
+2024.09.23 20:32:01.937   Creating candidate facets for edge creation
+2024.09.23 20:32:04.016     Done creating candidate facets for edge creation
+2024.09.23 20:32:04.098   Creating scene edges
+2024.09.23 20:32:04.278     Done creating scene edges
+2024.09.23 20:32:04.382   Finishing scene edges
+2024.09.23 20:32:04.553     Done finishing scene edges
+2024.09.23 20:32:04.851 Writing 78252 triangles to cache file
+2024.09.23 20:32:04.899 Writing edgeset (38749 edges) to cache
+2024.09.23 20:32:04.950 Writing property list (1 properties) to cache
+2024.09.23 20:32:04.950   Property: 0, name=po_object_type, 78252 entries
+2024.09.23 20:32:04.980 Successfully generated geometry cache; exiting.
+
+2024.09.23 20:32:04.982 Mon Sep 23 20:32:04 2024
+
+
+
+2024.09.23 20:32:04.982 Total Runtime: : 00:00:04.965

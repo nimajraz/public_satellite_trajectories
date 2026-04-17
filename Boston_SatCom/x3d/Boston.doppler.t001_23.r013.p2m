@@ -1,0 +1,27 @@
+# <Transmitter Set: Tx: 23 LEO_Satellite_1 - Point 1> 
+# <Receiver Set: Rx: 13 User_vehicle > 
+# <number of receiver points>
+# <receiver point number> <number of paths for this point>
+# <path number> <doppler shift (Hz)> << received power(dBm)>
+ 1
+1 20
+1 0 -147.252 
+2 0 -151.118 
+3 0 -180.363 
+4 0 -181.01 
+5 0 -183.504 
+6 0 -190.175 
+7 0 -193.245 
+8 0 -199.608 
+9 0 -205.929 
+10 0 -206.659 
+11 0 -207.53 
+12 0 -212.944 
+13 0 -213.263 
+14 0 -215.361 
+15 0 -216.328 
+16 0 -216.35 
+17 0 -221.169 
+18 0 -225.491 
+19 0 -225.589 
+20 0 -227.461 

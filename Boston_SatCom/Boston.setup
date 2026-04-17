@@ -1,0 +1,726 @@
+Format type:keyword version: 1.1.0
+begin_<project> Boston 5G
+project_id 24241
+begin_<globals> 
+longitude -71.0592953058892
+latitude 42.3562837721078
+end_<globals>
+FirstAvailableFeatureNumber 13
+FirstAvailableUnknownLayoutNumber 0
+FirstAvailableStudyAreaNumber 7
+FirstAvailableAntennaNumber 9
+FirstAvailableWaveformNumber 4
+begin_<caches> 
+begin_<cache> 
+type X3DGeometry
+feature -1
+filename ./Boston.X3DGeometry.cache
+valid true
+end_<cache>
+end_<caches>
+begin_<studyarea> Channel generation SatCom
+StudyAreaNumber 6
+active
+begin_<partitioning> 
+partitioning_type disabled
+queuing_type local
+num_partitions 2
+num_ranks 2
+extra_queue_options 
+end_<partitioning>
+begin_<apg_acceleration> 
+enabled no
+workflow_mode full
+binary_output_mode per_path_utm
+binary_rate 0 active
+database_mode write
+path_depth 25
+adjacency_distance 10
+end_<apg_acceleration>
+begin_<diffuse_scattering> 
+enabled no
+diffuse_reflections 2
+diffuse_diffractions 1
+diffuse_transmissions 0
+final_interaction_only yes
+spatial_resolution 2
+end_<diffuse_scattering>
+autoboundary 1
+begin_<model> 
+x3d
+num_threads 4
+pressure 0
+temperature 0
+humidity 0
+initial_ray_mode uniform_sweep
+foliage_model 2
+foliage_attenuation 1
+mobility_platform_time_interval 1
+ray_spacing 0.25
+plane_wave_phase_reference automatic
+0 0 99.0313
+max_reflections 3
+max_transmissions 0
+max_wedge_diffractions 1
+begin_<OutputRequests> 
+CEF no
+ComplexImpulseResponse yes
+DelaySpread yes
+DirectionOfArrival yes
+DirectionOfDeparture yes
+ElectroMagneticFields no
+FSPathloss yes
+FSPower no
+MeanDirectionOfArrival no
+MeanDirectionOfDeparture no
+MeanTimeOfArrival no
+Pathloss yes
+Paths yes
+Power yes
+TimeOfArrival yes
+XPathloss no
+end_<OutputRequests>
+end_<model>
+begin_<boundary> 
+begin_<reference> 
+cartesian
+longitude -71.0592953058892
+latitude 42.3562837721078
+visible no
+terrain
+end_<reference>
+zmin -0.25
+zmax 198.312606811523
+nVertices 4
+-611.665710449219 -565.541687011719 0
+611.665710449219 -565.541687011719 0
+611.665710449219 565.541687011719 0
+-611.665710449219 565.541687011719 0
+end_<boundary>
+begin_<MonteCarlo> 
+monte_carlo_updated no
+monte_carlo_active no
+monte_carlo_iterations 10
+monte_carlo_seed 1
+end_<MonteCarlo>
+begin_<MPE> 
+mpe_is_active inactive
+mpestandard controlled
+mpe_averaging_time 300
+mpe_averaging_time_short 0.1
+mpe_user_efield_peak 100000
+mpe_user_efield_rms 61.4
+mpe_user_hfield_rms 0.163
+mpe_user_power_short 10
+mpe_user_power 2
+end_<MPE>
+end_<studyarea>
+begin_<feature> 
+feature 0
+foliage
+active
+filename ./Trees height and Width sample.veg
+end_<feature>
+begin_<feature> 
+feature 2
+terrain
+active
+filename ./Boston terrain.ter
+end_<feature>
+begin_<feature> 
+feature 3
+city
+active
+filename ./Boston Remcom Sample_002_Geographic.city
+end_<feature>
+begin_<feature> 
+feature 5
+object
+inactive
+filename ./City Bus A.object
+end_<feature>
+begin_<feature> 
+feature 6
+object
+inactive
+filename ./Hatchback A.object
+end_<feature>
+begin_<feature> 
+feature 7
+object
+inactive
+filename ./Yellow Cab A.object
+end_<feature>
+begin_<feature> 
+feature 9
+object
+inactive
+filename ./Hatchback B.object
+end_<feature>
+begin_<feature> 
+feature 10
+object
+inactive
+filename ./City Bus B.object
+end_<feature>
+begin_<feature> 
+feature 11
+object
+inactive
+filename ./City Bus C.object
+end_<feature>
+begin_<txrx_sets> 
+filename ./Boston.txrx
+FirstAvailableTxRxNumber 53
+end_<txrx_sets>
+FirstAvailableCommSystemNumber 2
+begin_<CommSystem> SISO Throughput
+CommSystemNumber 0
+inactive
+AnalysisOption Throughput
+NoisePowerDensity -174
+UniformInterference -250
+BestTxCriterion 0
+BerBandwidth 1
+ModulationScheme DPSK
+AlphabetSize 2
+SpreadSpectrumProcessingGain 1
+AnalysisType AWGN
+BitRate 1e+06
+OutageBerThreshold 0.001
+WirelessAccessMethod UserDefinedTable
+ThroughputBandwidth 100
+NumberOfDataStreams 1
+UserDefinedFile ./5GNR_100MHz_3GPPSpec.wam
+MimoMethod Beamforming / Diversity
+IncludeMimoMutualCoupling no
+TxBeamformingOption No Beamforming/Precoding
+RxDiversity Selection Combining
+TxPrecodingFilename 
+RxPrecodingFilename 
+DoBaseStationsInterfere 1
+PowerAllocationMethod UniformPowerAllocationMethod
+UseDefaultMaxStreams yes
+DefaultMaxStreams 8
+UserSpecifiedMaxStreams 8
+UseEqualMcrAcrossStreams yes
+SigParSignalBandwidth 1
+end_<CommSystem>
+begin_<CommSystem> LEO SatCom
+CommSystemNumber 1
+inactive
+AnalysisOption Shannon Capacity
+NoisePowerDensity -174
+UniformInterference -250
+BestTxCriterion 0
+BerBandwidth 1
+ModulationScheme DPSK
+AlphabetSize 2
+SpreadSpectrumProcessingGain 1
+AnalysisType AWGN
+BitRate 1e+06
+OutageBerThreshold 0.001
+WirelessAccessMethod WiMax
+ThroughputBandwidth 20
+NumberOfDataStreams 1
+UserDefinedFile 
+MimoMethod Beamforming / Diversity
+IncludeMimoMutualCoupling no
+TxBeamformingOption No Beamforming/Precoding
+RxDiversity Selection Combining
+TxPrecodingFilename 
+RxPrecodingFilename 
+DoBaseStationsInterfere 1
+PowerAllocationMethod UniformPowerAllocationMethod
+UseDefaultMaxStreams yes
+DefaultMaxStreams 8
+UserSpecifiedMaxStreams 8
+UseEqualMcrAcrossStreams yes
+SigParSignalBandwidth 50
+end_<CommSystem>
+begin_<antenna> XF MIMO : MIMOdata ref resim @ 28000 MHz
+description XF MIMO : MIMOdata ref resim @ 28000 MHz
+antenna 0
+type MIMO
+waveform 2
+sparamFilename 
+selectedElement 0
+renderingSize 0.005
+begin_<antenna> Feed 1
+antenna 0
+type userdefined
+waveform 2
+power_threshold -250
+cable_loss 0
+VSWR 1
+gain 0
+component TotalGain
+gain_range 40
+show_arrow no
+is_sphere no
+SurfaceMounted no
+filename ./p1_f0.uan
+gainSpecification UserSpecified
+operationalGain 0
+end_<antenna>
+begin_<antenna> Feed 2
+antenna 0
+type userdefined
+waveform 2
+power_threshold -250
+cable_loss 0
+VSWR 1
+gain 0
+component TotalGain
+gain_range 40
+show_arrow no
+is_sphere no
+SurfaceMounted no
+filename ./p2_f0.uan
+gainSpecification UserSpecified
+operationalGain 0
+end_<antenna>
+begin_<antenna> Feed 3
+antenna 0
+type userdefined
+waveform 2
+power_threshold -250
+cable_loss 0
+VSWR 1
+gain 0
+component TotalGain
+gain_range 40
+show_arrow no
+is_sphere no
+SurfaceMounted no
+filename ./p3_f0.uan
+gainSpecification UserSpecified
+operationalGain 0
+end_<antenna>
+begin_<antenna> Feed 4
+antenna 0
+type userdefined
+waveform 2
+power_threshold -250
+cable_loss 0
+VSWR 1
+gain 0
+component TotalGain
+gain_range 40
+show_arrow no
+is_sphere no
+SurfaceMounted no
+filename ./p4_f0.uan
+gainSpecification UserSpecified
+operationalGain 0
+end_<antenna>
+begin_<MimoElement> 
+position 0.0213168 0.0286832 0.0005
+antenna 0
+rotation 0 0 0
+end_<MimoElement>
+begin_<MimoElement> 
+position 0.0286832 0.0286832 0.0005
+antenna 1
+rotation 0 0 0
+end_<MimoElement>
+begin_<MimoElement> 
+position 0.0213168 0.0213168 0.0005
+antenna 2
+rotation 0 0 0
+end_<MimoElement>
+begin_<MimoElement> 
+position 0.0286832 0.0213168 0.0005
+antenna 3
+rotation 0 0 0
+end_<MimoElement>
+end_<antenna>
+begin_<antenna> 2x2 MIMO Half-wave dipole
+description 2x2 MIMO Half-wave dipole
+antenna 1
+type MIMO
+waveform 2
+sparamFilename 
+selectedElement 0
+renderingSize 0.0681347
+begin_<antenna> Half-wave dipole
+antenna 0
+type HalfWaveDipole
+waveform 2
+polarization vertical
+power_threshold -250
+cable_loss 0
+VSWR 1
+component TotalGain
+gain_range 40
+show_arrow no
+is_sphere no
+end_<antenna>
+begin_<MimoElement> 
+position -0.0749481 -0.0749481 -0
+antenna 0
+rotation 0 0 0
+end_<MimoElement>
+begin_<MimoElement> 
+position -0.0749481 0.0749481 -0
+antenna 0
+rotation 0 0 0
+end_<MimoElement>
+begin_<MimoElement> 
+position 0.0749481 -0.0749481 -0
+antenna 0
+rotation 0 0 0
+end_<MimoElement>
+begin_<MimoElement> 
+position 0.0749481 0.0749481 -0
+antenna 0
+rotation 0 0 0
+end_<MimoElement>
+end_<antenna>
+begin_<antenna> Isotropic_RHCP
+antenna 2
+type isotropic
+waveform 2
+polarization RightCircular
+power_threshold -250
+cable_loss 0
+VSWR 1
+component TotalGain
+gain_range 40
+show_arrow no
+is_sphere no
+end_<antenna>
+begin_<antenna> Sector Horn - Directional
+antenna 3
+type directional
+waveform 2
+polarization vertical
+power_threshold -250
+cable_loss 0
+VSWR 1
+component TotalGain
+gain_range 40
+show_arrow no
+is_sphere no
+eplane_hpbw 60
+hplane_hpbw 90
+eplane_fnbw 180
+hplane_fnbw 180
+end_<antenna>
+begin_<antenna> Directional
+antenna 4
+type directional
+waveform 2
+polarization vertical
+power_threshold -250
+cable_loss 0
+VSWR 1
+component TotalGain
+gain_range 40
+show_arrow no
+is_sphere no
+eplane_hpbw 65
+hplane_hpbw 90
+eplane_fnbw 180
+hplane_fnbw 180
+end_<antenna>
+begin_<antenna> User vehicle MIMO
+antenna 5
+type MIMO
+waveform 2
+sparamFilename 
+selectedElement 0
+renderingSize 0.006
+begin_<antenna> Isotropic
+antenna -1
+type isotropic
+waveform 2
+polarization vertical
+power_threshold -250
+cable_loss 0
+VSWR 1
+component TotalGain
+gain_range 40
+show_arrow no
+is_sphere no
+end_<antenna>
+begin_<MimoElement> 
+position -0.0196371 -0.0196371 -0
+antenna 0
+rotation 0 0 0
+end_<MimoElement>
+begin_<MimoElement> 
+position -0.0196371 -0.00654569 -0
+antenna 0
+rotation 0 0 0
+end_<MimoElement>
+begin_<MimoElement> 
+position -0.0196371 0.00654569 -0
+antenna 0
+rotation 0 0 0
+end_<MimoElement>
+begin_<MimoElement> 
+position -0.0196371 0.0196371 -0
+antenna 0
+rotation 0 0 0
+end_<MimoElement>
+begin_<MimoElement> 
+position -0.00654569 -0.0196371 -0
+antenna 0
+rotation 0 0 0
+end_<MimoElement>
+begin_<MimoElement> 
+position -0.00654569 -0.00654569 -0
+antenna 0
+rotation 0 0 0
+end_<MimoElement>
+begin_<MimoElement> 
+position -0.00654569 0.00654569 -0
+antenna 0
+rotation 0 0 0
+end_<MimoElement>
+begin_<MimoElement> 
+position -0.00654569 0.0196371 -0
+antenna 0
+rotation 0 0 0
+end_<MimoElement>
+begin_<MimoElement> 
+position 0.00654569 -0.0196371 -0
+antenna 0
+rotation 0 0 0
+end_<MimoElement>
+begin_<MimoElement> 
+position 0.00654569 -0.00654569 -0
+antenna 0
+rotation 0 0 0
+end_<MimoElement>
+begin_<MimoElement> 
+position 0.00654569 0.00654569 -0
+antenna 0
+rotation 0 0 0
+end_<MimoElement>
+begin_<MimoElement> 
+position 0.00654569 0.0196371 -0
+antenna 0
+rotation 0 0 0
+end_<MimoElement>
+begin_<MimoElement> 
+position 0.0196371 -0.0196371 -0
+antenna 0
+rotation 0 0 0
+end_<MimoElement>
+begin_<MimoElement> 
+position 0.0196371 -0.00654569 -0
+antenna 0
+rotation 0 0 0
+end_<MimoElement>
+begin_<MimoElement> 
+position 0.0196371 0.00654569 -0
+antenna 0
+rotation 0 0 0
+end_<MimoElement>
+begin_<MimoElement> 
+position 0.0196371 0.0196371 -0
+antenna 0
+rotation 0 0 0
+end_<MimoElement>
+end_<antenna>
+begin_<antenna> Isotropic_VP_GPS
+antenna 6
+type isotropic
+waveform 3
+polarization vertical
+power_threshold -250
+cable_loss 0
+VSWR 1
+component TotalGain
+gain_range 40
+show_arrow no
+is_sphere no
+end_<antenna>
+begin_<antenna> Isotropic_VP_LEO
+antenna 8
+type isotropic
+waveform 2
+polarization vertical
+power_threshold -250
+cable_loss 0
+VSWR 1
+component TotalGain
+gain_range 40
+show_arrow no
+is_sphere no
+end_<antenna>
+begin_<Waveform> 28 GHz Sinusoid
+description                                                                                                           2x2 MIMO Half-wave dipole
+Sinusoid
+waveform 1
+begin_<FrequencySweep> 
+SweepType StartEndCount
+StartValue 500.000
+Increment 10000.000
+Count 10
+EndValue 1500.000
+end_<FrequencySweep>
+CarrierFrequency 28000000000.000
+phase 0.000
+bandwidth 1000000.000
+end_<Waveform>
+begin_<Waveform> Ku-band carrier
+description                                                                                                           2x2 MIMO Half-wave dipole
+Sinusoid
+waveform 2
+begin_<FrequencySweep> 
+SweepType StartEndCount
+StartValue 500.000
+Increment 10000.000
+Count 10
+EndValue 1500.000
+end_<FrequencySweep>
+CarrierFrequency 11450000000.000
+phase 0.000
+bandwidth 1000000.000
+end_<Waveform>
+begin_<Waveform> GPS L1 band
+Sinusoid
+waveform 3
+begin_<FrequencySweep> 
+SweepType StartIncrementCount
+StartValue 10000.000
+Increment 10000.000
+Count 10
+EndValue 100000.000
+end_<FrequencySweep>
+CarrierFrequency 1575420043.945
+phase 0.000
+bandwidth 1000000.000
+end_<Waveform>
+FirstAvailableFilterNumber 0
+begin_<requests> 
+cartesian
+sealevel
+local
+CalculationMode New
+MaxRenderedPaths 25
+FieldAnimationIncrement 10
+FieldAnimationTimeAveraged yes
+CEF no
+ComplexImpulseResponse yes
+DelaySpread yes
+FieldAnimation no
+DirectionOfArrival yes
+DirectionOfDeparture yes
+ElectricFieldVsFrequency no
+ElectricFieldVsTime no
+EMFields no
+FSPathloss yes
+FSPower no
+InputData no
+MeanDirectionOfArrival no
+MeanDirectionOfDeparture no
+MeanTimeOfArrival no
+Pathloss yes
+Paths yes
+Power yes
+PowerDelayProfile no
+TimeOfArrival yes
+XPathloss no
+TerrainProfile no
+end_<requests>
+begin_<Scales> 
+begin_<RcvdPower> 
+AutoScaling 0
+DrawValues 0
+AutoUpdating 1
+Discrete 0
+UseGlobalOpacity 0
+ManualValuesSet 1
+ClampedHigh 1
+ClampedLow 1
+Alpha 6.000e-01
+ManualMin -1.100e+02
+ManualMax -4.000e+01
+TextColor 1.000 1.000 1.000
+Colors 6
+0.298 0.000 0.498
+0.000 0.000 1.000
+0.000 1.000 0.000
+1.000 1.000 0.000
+1.000 0.498 0.000
+1.000 0.000 0.000
+PartitionValues 
+5
+-9.833e+01 -8.667e+01 -7.500e+01 -6.333e+01 -5.167e+01 
+end_<RcvdPower>
+begin_<Throughput> 
+AutoScaling 1
+DrawValues 0
+AutoUpdating 1
+Discrete 0
+UseGlobalOpacity 1
+ManualValuesSet 0
+ClampedHigh 1
+ClampedLow 1
+Alpha 1.000
+ManualMin 53.870
+ManualMax 538.710
+TextColor 1.000 1.000 1.000
+Colors 6
+0.298 0.000 0.498
+0.000 0.000 1.000
+0.000 1.000 0.000
+1.000 1.000 0.000
+1.000 0.498 0.000
+1.000 0.000 0.000
+PartitionValues 
+5
+0.000e+00 0.000e+00 0.000e+00 0.000e+00 0.000e+00 
+end_<Throughput>
+begin_<MpeThreshhold> 
+AutoScaling 0
+DrawValues 0
+AutoUpdating 0
+Discrete 1
+UseGlobalOpacity 1
+ManualValuesSet 1
+ClampedHigh 1
+ClampedLow 1
+Alpha 1.000e+00
+ManualMin 0.000e+00
+ManualMax 2.000e+02
+TextColor 1.000 1.000 1.000
+Colors 4
+0.300 0.000 0.500
+0.000 1.000 0.000
+1.000 1.000 0.000
+1.000 0.000 0.000
+PartitionValues 
+3
+0.001 50.000 100.000 
+end_<MpeThreshhold>
+begin_<Special1> 
+AutoScaling 1
+DrawValues 0
+AutoUpdating 1
+Discrete 0
+UseGlobalOpacity 0
+ManualValuesSet 0
+ClampedHigh 1
+ClampedLow 1
+Alpha 8.000e-01
+ManualMin 0.000e+00
+ManualMax 0.000e+00
+TextColor 1.000 1.000 1.000
+Colors 6
+0.300 0.000 0.500
+0.000 0.000 1.000
+0.000 1.000 0.000
+1.000 1.000 0.000
+1.000 0.500 0.000
+1.000 0.000 0.000
+PartitionValues 
+5
+1.000e-28 1.000e-28 1.000e-28 1.000e-28 1.000e-28 
+end_<Special1>
+end_<Scales>
+end_<project>

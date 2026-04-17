@@ -1,0 +1,4 @@
+# <Transmitter Set: Tx: 51 BS - Point 1> 
+# <Receiver Set: Rx: 52 UE> 
+# <X(m)> <Y(m)> <Z(m)> <Distance(m)> <TransmissionLoss(dB)>
+1 -233.57 -268.283 2 356.167 120.866

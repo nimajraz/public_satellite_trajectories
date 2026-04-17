@@ -1,0 +1,142 @@
+
+
+wibatch version 3.4.4.13 - r80045
+  Built with Microsoft Visual Studio 1900
+  Built with Qt 4.8.7
+  Using Qt 4.8.7
+
+2025.03.10 14:16:05.782 Hostname: Nima (pid: 29640)
+2025.03.10 14:16:05.782 Set working directory: C:/Users/nrazavi/OneDrive - UC San Diego/Desktop/UE_ok/Ray_Tracing_Boston/Boston_SatCom
+2025.03.10 14:16:05.795 Mon Mar 10 14:16:05 2025
+
+2025.03.10 14:16:05.830 OptiX Runtime version = 60807
+2025.03.10 14:16:05.832 CUDA Runtime version = 9.2
+2025.03.10 14:16:05.832 CUDA Driver version  = 12.6
+2025.03.10 14:16:05.833 GPU device #0: [NVIDIA GeForce RTX 4070 Laptop GPU], 8.9 capability, 36 total cores, 1024 threads per block
+
+2025.03.10 14:16:06.201 Initializing X3D model
+
+2025.03.10 14:16:06.222 ============ ATMOSPHERE ============
+
+2025.03.10 14:16:06.222 Pressure = 0
+2025.03.10 14:16:06.222 Temperature = 0
+2025.03.10 14:16:06.222 Humidity = 0
+
+2025.03.10 14:16:06.224 Added 0 route and 0 snapshot platforms.
+2025.03.10 14:16:06.224 ============ GEOMETRY ============
+
+2025.03.10 14:16:06.224 Processing geometry (4 CPU threads)
+2025.03.10 14:16:06.228 Loaded geometry: ./Boston.X3DGeometry.cache
+2025.03.10 14:16:06.284   Lowering structures to terrain
+2025.03.10 14:16:06.337     Done lowering structures to terrain
+2025.03.10 14:16:06.591   Processing foliage geometry
+2025.03.10 14:16:06.610     Done processing foliage geometry
+
+2025.03.10 14:16:06.611  ============ TRANSMITTER/RECEIVER SETS ============
+
+2025.03.10 14:16:06.611 Generating transmitter and receiver sets
+2025.03.10 14:16:06.624 TxRx set: BS  Set number: 51  Type: PointSet  Number of points: 1  APG Accelerated: no  Fit to terrain: yes
+2025.03.10 14:16:06.624   Transmitter:
+2025.03.10 14:16:06.625     Input power (dBm): 30
+2025.03.10 14:16:06.625     Waveform: Sinusoid  Amplitude: 1  Carrier frequency (MHz): 11450  Phase (degrees): 0
+2025.03.10 14:16:06.625     Antenna: Isotropic  Cable loss (dB): 0  Polarization: RHCP  Power threshold (dBm): -250  Temperature (K): 293  VSWR: 1
+
+2025.03.10 14:16:06.625 TxRx set: UE  Set number: 52  Type: PointSet  Number of points: 1  APG Accelerated: no  Fit to terrain: yes
+2025.03.10 14:16:06.625   Receiver:
+2025.03.10 14:16:06.625     Collection radius (m): auto
+2025.03.10 14:16:06.625     Waveform: Sinusoid  Amplitude: 1  Carrier frequency (MHz): 11450  Phase (degrees): 0
+2025.03.10 14:16:06.625     Antenna: Isotropic  Cable loss (dB): 0  Polarization: RHCP  Power threshold (dBm): -250  Temperature (K): 293  VSWR: 1
+
+2025.03.10 14:16:06.625   Auto Collection Radius = 7.31713m
+2025.03.10 14:16:06.626 ============ MATERIALS ============
+
+2025.03.10 14:16:06.640 Material number: 1  Type: DielectricHalfspace  Thickness (m): 0
+2025.03.10 14:16:06.640   Layer 0: 
+2025.03.10 14:16:06.640     Relative permittivity: 5.7  Conductivity (S/m): 9.5  Thickness (m): 0  Roughness (m): 0
+
+2025.03.10 14:16:06.640 Material number: 0  Type: LayeredDielectric  Thickness (m): 0
+2025.03.10 14:16:06.640   Layer 0: 
+2025.03.10 14:16:06.640     Relative permittivity: 15  Conductivity (S/m): 0.015  Thickness (m): 0.3  Roughness (m): 0
+
+2025.03.10 14:16:06.640 Material number: 1  Type: LayeredDielectric  Thickness (m): 0
+2025.03.10 14:16:06.640   Layer 0: 
+2025.03.10 14:16:06.640     Relative permittivity: 4.44  Conductivity (S/m): 0.001  Thickness (m): 0.125  Roughness (m): 0
+
+2025.03.10 14:16:06.640 Material number: 2  Type: LayeredDielectric  Thickness (m): 0
+2025.03.10 14:16:06.640   Layer 0: 
+2025.03.10 14:16:06.640     Relative permittivity: 6.27  Conductivity (S/m): 0.2287  Thickness (m): 0.003  Roughness (m): 0
+
+2025.03.10 14:16:06.642 Building structure facet lists...
+
+2025.03.10 14:16:06.645 ============ SCENE ============
+
+2025.03.10 14:16:06.645 Scene information: 
+                          Number of original facets: 69724
+                          Number of spheres: 1
+
+                          Maximum Scene Distance: 3353.93
+                          Bounding box: 
+                            Minimum: (-611.416, -565.292, 0)
+                            Maximum: (611.416, 565.292, 190.063)
+
+                          Number of superedges: 38749
+
+2025.03.10 14:16:06.814 ============ MODEL ============
+
+2025.03.10 14:16:06.826 Starting X3D ray tracing for Tx set 51, point 1 (point 1 of 1 total)
+2025.03.10 14:16:06.826   Diffraction cone ray angle = 0.25
+2025.03.10 14:16:06.826   Using 1 GPU ray tracer (4 CPU threads)
+2025.03.10 14:16:06.874   Ray tracing ranges: 
+2025.03.10 14:16:06.874     Minimum phi: 0
+2025.03.10 14:16:06.874     Maximum phi: 360
+2025.03.10 14:16:06.874     Minimum theta: 0
+2025.03.10 14:16:06.874     Maximum theta: 180
+2025.03.10 14:16:06.874   Model parameters: 
+2025.03.10 14:16:06.874     Reflections:         3
+2025.03.10 14:16:06.875     Transmissions:       0
+2025.03.10 14:16:06.875     Diffractions:        1
+2025.03.10 14:16:06.875     Ray spacing (degrees): 0.25
+
+2025.03.10 14:16:06.877   Advanced model parameters:
+2025.03.10 14:16:06.877     Maximum reflections before first diffraction: 2
+2025.03.10 14:16:06.877     Maximum reflections between two diffractions: 0
+2025.03.10 14:16:06.877     Maximum reflections after last diffraction: 2
+2025.03.10 14:16:06.878   Detected 1 GPU devices.
+2025.03.10 14:16:07.312   Licensed 1 GPU devices.
+2025.03.10 14:16:07.312   Running on 1 GPU devices.
+2025.03.10 14:16:07.312     Device ID's: [ 0 ]
+2025.03.10 14:16:07.591   Optimized concurrent GPU rays: 65536
+
+2025.03.10 14:16:08.570   Beginning next round of queued diffractions
+
+2025.03.10 14:16:10.024   Total Number of Rays shot: 11206656
+2025.03.10 14:16:10.024   Total Number of active rays shot: 9899180
+2025.03.10 14:16:10.024   Total Initial Rays shot: 663228
+2025.03.10 14:16:10.024   100 partial paths from Tx to edges.
+2025.03.10 14:16:10.025   Ray tracing encountered no path producing elements!
+
+2025.03.10 14:16:10.025   Calculating E-fields and generating output
+
+2025.03.10 14:16:10.027     ============ ATMOSPHERE ============
+2025.03.10 14:16:10.027     Frequency = 1.145e+10
+2025.03.10 14:16:10.027     Attenuation (db/km) = 0
+2025.03.10 14:16:10.039     Original interaction chains:             0
+2025.03.10 14:16:10.039     Interaction chains eliminated:           0
+2025.03.10 14:16:10.039     Physical paths generated:                0
+2025.03.10 14:16:10.039     High power paths retained:               0
+2025.03.10 14:16:10.039     Low power paths eliminated:              0
+
+
+
+2025.03.10 14:16:10.109 Mon Mar 10 14:16:10 2025
+
+2025.03.10 14:16:10.110 Writing P2M output files
+2025.03.10 14:16:10.118 Finished writing P2M output files
+
+2025.03.10 14:16:10.119 Geometry Processing Time: : 00:00:00.387
+2025.03.10 14:16:10.119 TxRx Set Generation Time: : 00:00:00.014
+2025.03.10 14:16:10.119 Path Discovery Time: 00:00:03.149
+2025.03.10 14:16:10.119 Path Generation Time: 00:00:00.014
+2025.03.10 14:16:10.119 Writing P2M Output Time: 00:00:00.008
+
+2025.03.10 14:16:10.119 Total Runtime: : 00:00:04.323

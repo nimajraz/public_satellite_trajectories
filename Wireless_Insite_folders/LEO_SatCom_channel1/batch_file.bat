@@ -1,0 +1,1 @@
+"C:\Program Files\Remcom\Wireless InSite 3.4.4\bin\\calc\wibatch.exe" -file "Boston.Channel generation SatCom.xml" -outdir "Channel generation SatCom/" -set_licenses "27001@lagoelas.ucsd.edu"
