@@ -1,3 +1,17 @@
+## Citation Guidelines
+If you plan to use this code or parts of it in your own research, please cite the following paper:
+>N. Razavi, M. Bayraktar, N. González-Prelcic and R. W. Heath, "Interference-Aware Multiuser Hybrid Precoding for Coexistence with LEO Satellite Communication," MILCOM 2025 - 2025 IEEE Military Communications Conference (MILCOM), Los Angeles, CA, USA, 2025, pp. 344-349, doi: 10.1109/MILCOM64451.2025.11310055.
+**BibTeX:**
+```bibtex
+@inproceedings{razavi2025interference,
+  title={Interference-Aware Multiuser Hybrid Precoding for Coexistence with LEO Satellite Communication},
+  author={Razavi, Nima and Bayraktar, Murat and Gonz{\'a}lez-Prelcic, Nuria and Heath, Robert W},
+  booktitle={MILCOM 2025-2025 IEEE Military Communications Conference (MILCOM)},
+  pages={344--349},
+  year={2025},
+  organization={IEEE}
+}
+```
 Codes in this folder are used to automatically generate ray-tracing simulation results. 
 ### Generate the user and satellite trajectory
 1. Run 
